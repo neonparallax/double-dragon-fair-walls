@@ -62,7 +62,7 @@ The `tools/` folder has the Python script that builds the patch from an original
 
 ## Credits
 
-- **NeonStreetlight**: concept, design, hardware testing
+- **NeonParallax**: concept, design, hardware testing
 - Made with the help of **Claude** (Anthropic): disassembly, patch, test tools
 
 *Double Dragon* is © Technos Japan / Arc System Works. This project distributes a patch only.
